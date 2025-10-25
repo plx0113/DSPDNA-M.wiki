@@ -17,9 +17,9 @@ Multi-Scale Perceptual Losses
 Novel loss functions that model both human perception and physical accuracy would be needed, so the system can judge whether a “reconstructed” sound is not only numerically close but perceptually equivalent.
 
 Causal-Audio Reasoning
-A reasoning layer capable of linking cause and effect — for example, recognizing that a 6 kHz dip and softened transients likely result from de-essing — would have to emerge from supervised or self-supervised training.
+A reasoning layer capable of linking cause and effect, for example, recognizing that a 6 kHz dip and softened transients likely result from de-essing — would have to emerge from supervised or self-supervised training.
 
 Massive Paired Datasets
 The most challenging requirement would be a large-scale dataset of real DAW sessions paired with corresponding renders, to teach the model the ground truth of how parameter changes affect the resulting waveform.
 
-Achieving all of this would mean building the first system capable of scientific introspection of music — a machine that can look at a song and tell not only what it is, but how it was made. DSPDNA-M points toward that future, where audio becomes a readable, interpretable artifact of human creativity.
+Achieving all of this would mean building the first system capable of scientific introspection of music, a machine that can look at a song and tell not only what it is, but how it was made. DSPDNA-M points toward that future, where audio becomes a readable, interpretable artifact of human creativity.
